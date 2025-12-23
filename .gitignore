@@ -20,3 +20,4 @@ android/local.properties
 example/node_modules/
 example/ios/Pods/
 example/android/build/
+config.bat
