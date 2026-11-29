@@ -8,7 +8,7 @@
     "nim-glass": "./cli/index.js"
   },
   "scripts": {
-    "build": "node init && tsc",
+    "build": "tsc",
     "prepublishOnly": "npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
